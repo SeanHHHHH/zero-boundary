@@ -1,0 +1,37 @@
+# 零界：生存協議｜美術素材
+
+《零界：生存協議》（Zero Boundary）是手機橫式的多人即時生存對戰網頁遊戲。這個倉庫只放遊戲網頁用到的**美術圖檔**，透過 GitHub Pages 提供給遊戲讀取。
+
+- 遊戲網址：<https://zero-boundary-a3fa9.web.app>
+- 圖檔網址根目錄：<https://seanhhhhh.github.io/zero-boundary/>
+
+> 遊戲程式與設計文件不在這裡；這裡只有壓縮後的圖。
+
+## 內容總覽
+
+共 54 張 WebP 圖，約 1 MB。
+
+| 資料夾 | 內容 | 數量 | 尺寸 |
+|---|---|---|---|
+| `c/` | 角色頭像 `Cxx_avatar.webp` | 14 | 64 × 64 |
+| `c/` | 角色半身 `Cxx_half.webp` | 14 | 320 × 320 |
+| `c/` | 角色全身 `Cxx_fullbody.webp` | 14 | 400 × 600 |
+| `i/` | 道具圖 `<物品 ID>.webp` | 12 | 128 × 128 |
+
+## 命名規則
+
+- 角色：`C01`～`C14`，後面接 `_avatar`、`_half`、`_fullbody`。
+- 道具：檔名就是遊戲內的物品 ID（例如 `HP01.webp`、`BLA1.webp`）。只收有正式圖的道具，其餘在遊戲中以文字呈現。
+
+## 使用方式
+
+圖檔網址＝根目錄＋路徑，例如：
+
+```
+https://seanhhhhh.github.io/zero-boundary/c/C01_fullbody.webp
+https://seanhhhhh.github.io/zero-boundary/i/HP01.webp
+```
+
+## 版權
+
+圖檔為《零界：生存協議》專用素材，僅供該遊戲使用；未經同意請勿轉載、修改或另作他用。
